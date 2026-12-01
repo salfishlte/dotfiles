@@ -1,5 +1,5 @@
 ## dotfiles
-hyprland-based setup for my thinkpad t490. lightweight, fast and minimalistic dots for community
+hyprland-based setup for my thinkpad t490. lightweight, fast and minimalistic dots for community  
 using quickshell + automatic color sync with wallpaper via matugen
 
 <p align="center">
@@ -10,39 +10,38 @@ using quickshell + automatic color sync with wallpaper via matugen
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/659ebed4-580c-4828-b827-b33c8f8d65c8" width="100%" alt="preview">
+  <img src="https://github.com/user-attachments/assets/819c1755-ea4b-41ef-8a2c-e1d72cc3bf61" width="100%" alt="preview">
 </p>
 
 ---
 
-<table>
-<tr>
-<td valign="top" width="46%">
+<details>
+<summary>dependencies</summary>
 
-### dependencies
+> | part | tool |
+> | :--- | :--- |
+> | wm | `hyprland` |
+> | ui | `quickshell` |
+> | theme | `matugen`, `awww` |
+> | terminal | `kitty`, `fish` |
+> | files | `nautilus` |
+> | font | `jetbrains mono nf` |
 
-- **wm** — hyprland
-- **ui** — quickshell
-- **theme** — matugen, awww
-- **terminal** — kitty, fish
-- **files** — nautilus
-- **font** — jetbrains mono nf
+</details>
 
-</td>
-<td valign="top" width="54%">
+<details>
+<summary>keybinds</summary>
 
-### keybinds
+> | bind | action |
+> | :--- | :--- |
+> | `super + t` | terminal |
+> | `super + w` | browser |
+> | `super + e` | files |
+> | `super + r` | launcher & wallpapers |
+> | `super + s` | screenshot |
+> | `super + l` | lock screen |
+> | `super + q` | close window |
+> | `super + 1..5` | switch workspace |
+> | `alt + shift` | switch layout |
 
-- `super + t` — terminal
-- `super + w` — browser
-- `super + e` — files
-- `super + r` — launcher & wallpapers
-- `super + s` — screenshot
-- `super + l` — lock screen
-- `super + q` — close window
-- `super + 1..5` — switch workspace
-- `alt + shift` — switch layout
-
-</td>
-</tr>
-</table>
+</details>
