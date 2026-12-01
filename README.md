@@ -15,27 +15,34 @@ using quickshell + automatic color sync with wallpaper via matugen
 
 ---
 
-## dependencies
+<table>
+<tr>
+<td valign="top" width="46%">
 
-| ~ | stack |
-| :--- | ---: |
-| wm | `hyprland` |
-| ui | `quickshell` |
-| theme | `matugen` `awww` |
-| terminal | `kitty` `fish` |
-| files | `nautilus` |
-| font | `jetbrains mono nf` |
+### dependencies
 
-## keybinds
+- **wm** — hyprland
+- **ui** — quickshell
+- **theme** — matugen, awww
+- **terminal** — kitty, fish
+- **files** — nautilus
+- **font** — jetbrains mono nf
 
-| bind | action |
-| :--- | ---: |
-| `super + t` | terminal |
-| `super + w` | browser |
-| `super + e` | files |
-| `super + r` | launcher & wallpapers |
-| `super + s` | screenshot |
-| `super + l` | lock screen |
-| `super + q` | close window |
-| `super + 1..5` | switch workspace |
-| `alt + shift` | switch layout |
+</td>
+<td valign="top" width="54%">
+
+### keybinds
+
+- `super + t` — terminal
+- `super + w` — browser
+- `super + e` — files
+- `super + r` — launcher & wallpapers
+- `super + s` — screenshot
+- `super + l` — lock screen
+- `super + q` — close window
+- `super + 1..5` — switch workspace
+- `alt + shift` — switch layout
+
+</td>
+</tr>
+</table>
