@@ -13,36 +13,66 @@ using quickshell + automatic color sync with wallpaper via matugen
 
 <details>
 <summary>preview</summary>
+
 <img width="1920" height="1080" src="https://github.com/user-attachments/assets/295d3a68-c729-416a-936a-6f4faeaa6755" />
+
+</details>
+
+<details>
+<summary>installation</summary>
+
+1. clone repo
+
+```bash
+git clone https://github.com/salfishlte/dotfiles
+cd dotfiles
+```
+
+2. install dependencies
+
+```bash
+sudo pacman -S --needed hyprland quickshell awww matugen python python-pillow xdg-desktop-portal-hyprland pipewire wireplumber grim slurp wl-clipboard ttf-jetbrains-mono-nerd papirus-icon-theme noto-fonts kitty fish nautilus
+```
+
+> btw `super + w` uses `google-chrome-stable` by default and can be changed in .config/hypr/others/input.lua
+
+3. copy configs and apply wallpaper theme
+
+```bash
+mkdir -p ~/.config ~/.cache ~/Pictures/wallpapers
+cp -r config/* ~/.config/ && cp wallpaper/* ~/Pictures/wallpapers/
+ln -sf ~/Pictures/wallpapers/1.jpg ~/.cache/current_wallpaper
+```
+
 </details>
 
 <details>
 <summary>dependencies</summary>
-  
-> | part | tool |
-> | :--- | :--- |
-> | wm | `hyprland` |
-> | ui | `quickshell` |
-> | theme | `matugen`, `awww` |
-> | terminal | `kitty`, `fish` |
-> | files | `nautilus` |
-> | font | `jetbrains mono nf` |
-> 
+
+| part | tool |
+| :--- | :--- |
+| wm | `hyprland` |
+| ui | `quickshell` |
+| wallpaper | `awww` |
+| theme | `matugen`, `papirus-icon-theme` |
+| terminal | `kitty`, `fish` |
+| files | `nautilus` |
+| font | `ttf-jetbrains-mono-nerd`, `noto-fonts` |
+
 </details>
 
 <details>
 <summary>keybinds</summary>
-  
-> | bind | action |
-> | :--- | :--- |
-> | `super + t` | terminal |
-> | `super + w` | browser |
-> | `super + e` | files |
-> | `super + r` | launcher |
-> | `super + s` | screenshot |
-> | `super + q` | close window |
-> | `super + 1..5` | switch workspace |
-> | `alt + shift` | switch layout |
-> 
-</details>
 
+| bind | action |
+| :--- | :--- |
+| `super + t` | terminal |
+| `super + w` | browser |
+| `super + e` | files |
+| `super + r` | launcher |
+| `super + s` | screenshot |
+| `super + q` | close window |
+| `super + 1..5` | switch workspace |
+| `alt + shift` | switch layout |
+
+</details>
