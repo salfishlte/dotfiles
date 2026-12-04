@@ -1,0 +1,21 @@
+{
+    "bg": "{{colors.surface_container_lowest.dark.hex}}",
+    "surface": "{{colors.surface_container_lowest.dark.hex}}",
+    "surface_container": "{{colors.surface_container_low.dark.hex}}",
+    "panel": "{{colors.surface_container_lowest.dark.hex}}",
+    "panel_hover": "{{colors.surface_container.dark.hex}}",
+    "edge": "{{colors.surface_container_high.dark.hex}}",
+    "edge_subtle": "{{colors.surface_container.dark.hex}}",
+    "fg": "{{colors.on_surface.dark.hex}}",
+    "fg_subtle": "{{colors.on_surface_variant.dark.hex}}",
+    "dim": "{{colors.outline.dark.hex}}",
+    "bright": "{{colors.primary.dark.hex}}",
+    "accent": "{{colors.primary.dark.hex}}",
+    "accent2": "{{colors.secondary.dark.hex}}",
+    "ink": "{{colors.on_primary.dark.hex}}",
+    "ok": "{{colors.primary.dark.hex}}",
+    "caution": "{{colors.tertiary.dark.hex}}",
+    "info": "{{colors.secondary.dark.hex}}",
+    "warn": "{{colors.error.dark.hex}}",
+    "danger": "{{colors.error.dark.hex}}"
+}

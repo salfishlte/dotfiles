@@ -1,0 +1,5 @@
+hl.on("hyprland.start", function()
+    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
+    hl.exec_cmd("sh -c 'awww-daemon & i=0; while ! awww query >/dev/null 2>&1 && [ $i -lt 40 ]; do sleep 0.05; i=$((i+1)); done; awww restore || awww img ~/.cache/current_wallpaper'")
+    hl.exec_cmd("quickshell -d")
+end)
