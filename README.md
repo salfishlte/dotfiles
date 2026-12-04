@@ -9,11 +9,18 @@ using quickshell + automatic color sync with wallpaper via matugen
   <img src="https://img.shields.io/github/last-commit/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=git&logoColor=e3e2e9&v=2" height="26" alt="last commit">
 </p>
 
+
+
+---
+
+<details>
+<summary>preview</summary>
+  
 <p align="center">
   <img src="https://github.com/user-attachments/assets/819c1755-ea4b-41ef-8a2c-e1d72cc3bf61" width="100%" alt="preview">
 </p>
 
----
+</details>
 
 <details>
 <summary>dependencies</summary>
@@ -45,3 +52,4 @@ using quickshell + automatic color sync with wallpaper via matugen
 > | `alt + shift` | switch layout |
 
 </details>
+
