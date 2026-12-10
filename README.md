@@ -1,12 +1,13 @@
 ## dotfiles
-hyprland-based setup for my thinkpad t490. lightweight, fast and minimalistic dots for community  
+umbriel-based setup for my thinkpad t490. lightweight, fast and minimalistic dots for community  
 using quickshell + automatic color sync with wallpaper via matugen
 
 <p align="center">
   <img src="https://img.shields.io/badge/-arch%20linux-2d2f36?style=flat-square&labelColor=1a1b21&logo=archlinux&logoColor=e3e2e9" height="26" alt="os">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-hyprland%20lua-2d2f36?style=flat-square&labelColor=1a1b21&logo=hyprland&logoColor=e3e2e9" height="26" alt="wm">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-umbriel-2d2f36?style=flat-square&labelColor=1a1b21&logo=wayland&logoColor=e3e2e9" height="26" alt="wm">&nbsp;&nbsp;
   <img src="https://img.shields.io/github/stars/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=github&logoColor=e3e2e9&v=2" height="26" alt="stars">&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/last-commit/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=git&logoColor=e3e2e9&v=2" height="26" alt="last commit">
+  <img src="https://img.shields.io/github/last-commit/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=git&logoColor=e3e2e9&v=2" height="26" alt="last commit">&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/repo-size/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=files&logoColor=e3e2e9" height="26" alt="repo size">
 </p>
 
 ---
@@ -31,10 +32,10 @@ cd dotfiles
 2. install dependencies
 
 ```bash
-sudo pacman -S --needed hyprland quickshell awww matugen python python-pillow xdg-desktop-portal-hyprland pipewire wireplumber grim slurp wl-clipboard ttf-jetbrains-mono-nerd papirus-icon-theme noto-fonts kitty fish nautilus
+sudo pacman -S --needed umbriel xdg-desktop-portal-umbriel quickshell awww matugen pipewire wireplumber grim slurp wl-clipboard brightnessctl polkit-gnome networkmanager ttf-jetbrains-mono-nerd papirus-icon-theme noto-fonts kitty fish nautilus
 ```
 
-> btw `super + w` uses `google-chrome-stable` by default and can be changed in .config/hypr/others/input.lua
+> btw `super + w` uses `google-chrome-stable` by default and can be changed in `.config/umbriel/others/input.toml`
 
 3. copy configs and apply wallpaper theme
 
@@ -42,7 +43,10 @@ sudo pacman -S --needed hyprland quickshell awww matugen python python-pillow xd
 mkdir -p ~/.config ~/.cache ~/Pictures/wallpapers
 cp -r config/* ~/.config/ && cp wallpaper/* ~/Pictures/wallpapers/
 ln -sf ~/Pictures/wallpapers/1.jpg ~/.cache/current_wallpaper
+matugen image ~/Pictures/wallpapers/1.jpg -c ~/.config/matugen/config.toml -t scheme-tonal-spot --source-color-index 0
 ```
+
+4. start session from tty with `start-umbriel`
 
 </details>
 
@@ -51,7 +55,8 @@ ln -sf ~/Pictures/wallpapers/1.jpg ~/.cache/current_wallpaper
 
 | part | tool |
 | :--- | :--- |
-| wm | `hyprland` |
+| wm | `umbriel` |
+| portal | `xdg-desktop-portal-umbriel` |
 | ui | `quickshell` |
 | wallpaper | `awww` |
 | theme | `matugen`, `papirus-icon-theme` |
@@ -70,9 +75,10 @@ ln -sf ~/Pictures/wallpapers/1.jpg ~/.cache/current_wallpaper
 | `super + w` | browser |
 | `super + e` | files |
 | `super + r` | launcher |
+| `super + space` | wallpaper & theme picker |
 | `super + s` | screenshot |
 | `super + q` | close window |
+| `super + v` | toggle floating |
 | `super + 1..5` | switch workspace |
+| `super + lmb / rmb` | move / resize window |
 | `alt + shift` | switch layout |
-
-</details>
