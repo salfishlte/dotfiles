@@ -15,7 +15,7 @@ using quickshell + automatic color sync with wallpaper via matugen
 <details>
 <summary>preview</summary>
 
-<img width="1920" height="1080" src="https://github.com/user-attachments/assets/295d3a68-c729-416a-936a-6f4faeaa6755" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c67dacf7-fd0d-48dc-8805-c42f8b8229bb" />
 
 </details>
 
