@@ -3,11 +3,11 @@ umbriel-based setup for my thinkpad t490. lightweight, fast and minimalistic dot
 using quickshell + automatic color sync with wallpaper via matugen
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-arch%20linux-2d2f36?style=flat-square&labelColor=1a1b21&logo=archlinux&logoColor=e3e2e9" height="26" alt="os">&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-umbriel-2d2f36?style=flat-square&labelColor=1a1b21&logo=wayland&logoColor=e3e2e9" height="26" alt="wm">&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/stars/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=github&logoColor=e3e2e9&v=2" height="26" alt="stars">&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/last-commit/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=git&logoColor=e3e2e9&v=2" height="26" alt="last commit">&nbsp;&nbsp;
-  <img src="https://img.shields.io/github/repo-size/salfishlte/dotfiles?style=flat-square&label=&color=2d2f36&labelColor=1a1b21&logo=files&logoColor=e3e2e9" height="26" alt="repo size">
+  <img src="https://img.shields.io/badge/-arch%20linux-233d2e?style=flat-square&labelColor=15261c&logo=archlinux&logoColor=d8f3dc" height="26" alt="os">&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-umbriel-233d2e?style=flat-square&labelColor=15261c&logo=wayland&logoColor=d8f3dc" height="26" alt="wm">&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/stars/salfishlte/dotfiles?style=flat-square&label=&color=233d2e&labelColor=15261c&logo=github&logoColor=d8f3dc&v=2" height="26" alt="stars">&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/last-commit/salfishlte/dotfiles?style=flat-square&label=&color=233d2e&labelColor=15261c&logo=git&logoColor=d8f3dc&v=2" height="26" alt="last commit">&nbsp;&nbsp;
+  <img src="https://img.shields.io/github/repo-size/salfishlte/dotfiles?style=flat-square&label=&color=233d2e&labelColor=15261c&logo=files&logoColor=d8f3dc" height="26" alt="repo size">
 </p>
 
 ---
